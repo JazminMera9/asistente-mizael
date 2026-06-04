@@ -245,7 +245,7 @@ def analizar_gastos(data: ContenedorGastos):
     
     if not gastos:
         return {
-            "mensaje_analisis": "📊 *RESUMEN FINANCIERO SEMANAL* 📊\n\nHola Jazmin, esta semana no registraste ningún gasto. ¡Excelente control financiero! 💳"
+            "mensaje_analisis": "📊 *RESUMEN FINANCIERO DIARIO* 📊\n\nHola Jazmin, esta semana no registraste ningún gasto. ¡Excelente control financiero! 💳"
         }
     
     # Extraemos solo los montos numéricos válidos
@@ -262,13 +262,13 @@ def analizar_gastos(data: ContenedorGastos):
 
     # Lógica de Inteligencia de Negocios / Alertas analíticas
     if total > 200000:
-        alerta = "⚠️ *Alerta:* Tus gastos semanales están elevados. Intenta recortar 'gastos hormiga' los próximos días."
+        alerta = "⚠️ *Alerta:* Tus gastos diarios están elevados. Intenta recortar 'gastos hormiga' los próximos días."
     elif total > 100000:
         alerta = "👍 *Buen trabajo:* Calificación saludable. Tus finanzas se mantienen estables dentro de lo estimado."
     else:
-        alerta = "🎉 *¡Felicitaciones!:* Tuviste una semana de ahorro increíble. ¡Sigue así, vas por muy buen camino!"
+        alerta = "🎉 *¡Felicitaciones!:* Tuviste un dia de ahorro increíble. ¡Sigue así, vas por muy buen camino!"
 
-    mensaje_completo = f"""📊 *RESUMEN FINANCIERO SEMANAL* 📊
+    mensaje_completo = f"""📊 *RESUMEN FINANCIERO DIARIO* 📊
 
 Hola Jazmin, aquí tienes el análisis de tus finanzas de los últimos 7 días:
 
