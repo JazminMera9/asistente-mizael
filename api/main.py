@@ -245,7 +245,7 @@ def analizar_gastos(data: ContenedorGastos):
     
     if not gastos:
         return {
-            "mensaje_analisis": "📊 *RESUMEN FINANCIERO DIARIO* 📊\n\nHola Jazmin, esta semana no registraste ningún gasto. ¡Excelente control financiero! 💳"
+            "mensaje_analisis": "📊 *RESUMEN FINANCIERO * 📊\n\nHola Jazmin, esta semana no registraste ningún gasto. ¡Excelente control financiero! 💳"
         }
     
     # Extraemos solo los montos numéricos válidos
@@ -268,9 +268,9 @@ def analizar_gastos(data: ContenedorGastos):
     else:
         alerta = "🎉 *¡Felicitaciones!:* Tuviste un dia de ahorro increíble. ¡Sigue así, vas por muy buen camino!"
 
-    mensaje_completo = f"""📊 *RESUMEN FINANCIERO DIARIO* 📊
+    mensaje_completo = f"""📊 *RESUMEN FINANCIERO* 📊
 
-Hola Jazmin, aquí tienes el análisis de tus finanzas de los últimos 7 días:
+Hola Jazmin, aquí tienes el análisis de tus finanzas:
 
 💰 *Total Gastado:* ${total:,.0f} COP
 🧾 *Número de compras:* {cantidad}
